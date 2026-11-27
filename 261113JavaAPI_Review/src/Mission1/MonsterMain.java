@@ -34,7 +34,7 @@ public class MonsterMain {
             }
             if(!boss.isAlive()){
                 System.out.println("드래곤이 쓰러졌다!");
-                System.out.println("영웅 승리 총 " + loopCount + "라운드" );
+                System.out.printf("영웅 승리 총 " + "(%d)" + "라운드", loopCount);
             }
             if((boss.isAlive() && !slime.isAlive()) || (boss.isAlive() && !goblin.isAlive())){
                 if(!slime.isAlive()){
