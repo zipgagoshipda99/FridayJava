@@ -6,7 +6,7 @@ public class Employee {
         this.name = name;
         this.salary = salary;
     }
-    
+
     void work() {
         System.out.println(name + ": 월급 " + salary + "만원");
     }
